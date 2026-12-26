@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.log
+*.csv
+eye_user_profiles/
+gaze_calibration*.json
+gaze_validation*.json
+*_summary.json
+voices/
+.env
+EyeTracking/Eye_Tracking
